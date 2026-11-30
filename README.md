@@ -1,4 +1,4 @@
-# Kho Ứng Dụng TV LG (AV Sport & AV Movie)
+# Kho Ứng Dụng TV LG (AV Sport, AV Movie 4K & AV TV)
 
 Kho ứng dụng chính thức cho Smart TV LG webOS, tích hợp tự động cập nhật 1 chạm qua **webOS Homebrew Channel**.
 
@@ -12,15 +12,15 @@ Kho ứng dụng chính thức cho Smart TV LG webOS, tích hợp tự động c
 
 ---
 
-## 🚀 Hướng Dẫn Cập Nhật Tự Động 1 Chạm Trên TV (Homebrew Channel)
+## 🚀 Hướng Dẫn Cài Đặt & Cập Nhật Tự Động 1 Chạm Trên TV (Homebrew Channel)
 
 1. Mở ứng dụng **Homebrew Channel** trên TV LG.
-2. Bấm vào biểu tượng **Settings** (bánh răng cưa) ở góc trên.
+2. Bấm vào biểu tượng **Settings** (hình bánh răng cưa) ở góc trên bên phải.
 3. Chọn mục **Repositories** -> Chọn **Add Repository**.
 4. Nhập chính xác đường dẫn sau:
    ```
    https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/apps.json
    ```
-   *(Lưu ý: Chỉ nhập đúng đường link bắt đầu bằng `https://`, không có tiền tố nào khác).*
+   *(Lưu ý: Chỉ nhập đúng đường link bắt đầu bằng `https://`, không gõ chữ `ext` hay bất kỳ tiền tố nào khác).*
 5. Bấm **Add**.
-6. Từ nay, cả 2 app **AV Sport** và **AV Movie** sẽ hiển thị trong Homebrew Channel. Khi có bản cập nhật mới, TV sẽ tự báo chấm đỏ, bạn chỉ cần bấm **Update** bằng remote là xong!
+6. Từ nay, toàn bộ 3 ứng dụng **AV Sport**, **AV Movie 4K** và **AV TV (Miễn Phí)** sẽ hiển thị trong Homebrew Channel. Khi có phiên bản mới trên GitHub, ứng dụng Homebrew Channel sẽ tự động hiển thị nút **Update**, bạn chỉ cần dùng remote bấm Update là ứng dụng tự tải và cài đè phiên bản mới!
