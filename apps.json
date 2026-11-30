@@ -20,7 +20,7 @@
         "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
         "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.anhviet.avsport.tv_1.0.8_all.ipk",
         "ipkHash": {
-          "sha256": "d07cb378aa85cd542c8a454d3acfe10c7d4f1fff4c81347a2aded3d34c7df186"
+          "sha256": "6ec40467343be31239329a17ccc4d4156f54cca2f8fad5b2df16100841a4d92c"
         }
       }
     },
@@ -42,7 +42,7 @@
         "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
         "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.3_all.ipk",
         "ipkHash": {
-          "sha256": "59a516a3ac05470488f43e98420a444d11c2e3a0b2f2d79d2077be0d2b5b16af"
+          "sha256": "a11a93b1d9987dd2aa2ae5b523d219a64bedd39ffd5edc8435b58f986731fe36"
         }
       }
     },
@@ -64,7 +64,7 @@
         "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
         "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avdev.avtv_1.7.0_all.ipk",
         "ipkHash": {
-          "sha256": "9c45397e606f10b18d045055bda7b1ae227cdf0c97b4d6386986f2f4871d53ac"
+          "sha256": "ba5477fcc1b4032af8a8ca8a80e9d898273299732b3b4648e87746f0e4f9d325"
         }
       }
     }
