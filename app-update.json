@@ -14,5 +14,13 @@
     "changelog": "- Tự động kiểm tra bản cập nhật mới từ GitHub\n- Tối ưu tải phim 4K và điều khiển remote TV",
     "downloadUrl": "https://github.com/anhviet-key/tivi_lg/releases/download/v1.2.3/com.avmovie.webos_1.2.3_all.ipk",
     "forceUpdate": false
+  },
+  "avtv": {
+    "version": "1.7.0",
+    "releaseDate": "2026-11-30",
+    "title": "Bản cập nhật AV TV v1.7.0",
+    "changelog": "- Xem truyền hình trực tuyến miễn phí\n- Hỗ trợ đầy đủ kênh VTV, HTV, THVL & quốc tế",
+    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avdev.avtv_1.7.0_all.ipk",
+    "forceUpdate": false
   }
 }

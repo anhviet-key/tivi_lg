@@ -1,0 +1,13 @@
+{
+  "id": "com.avdev.avtv",
+  "version": "1.7.0",
+  "type": "web",
+  "title": "AV TV (Miễn Phí)",
+  "appDescription": "Xem truyền hình trực tuyến miễn phí (VTV, HTV, THVL, quốc tế) chất lượng cao HD/FHD trên Smart TV LG webOS. Điều khiển remote D-Pad mượt mà.",
+  "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avtv.png",
+  "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
+  "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avdev.avtv_1.7.0_all.ipk",
+  "ipkHash": {
+    "sha256": "9c45397e606f10b18d045055bda7b1ae227cdf0c97b4d6386986f2f4871d53ac"
+  }
+}
