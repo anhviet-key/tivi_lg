@@ -16,9 +16,10 @@ Kho ứng dụng chính thức cho Smart TV LG webOS, tích hợp tự động c
 1. Mở ứng dụng **Homebrew Channel** trên TV LG.
 2. Bấm vào biểu tượng **Settings** (bánh răng cưa) ở góc trên.
 3. Chọn mục **Repositories** -> Chọn **Add Repository**.
-4. Nhập đường dẫn sau:
-   `	ext
+4. Nhập chính xác đường dẫn sau:
+   ```
    https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/apps.json
-   `
+   ```
+   *(Lưu ý: Chỉ nhập đúng đường link bắt đầu bằng `https://`, không có tiền tố nào khác).*
 5. Bấm **Add**.
 6. Từ nay, cả 2 app **AV Sport** và **AV Movie** sẽ hiển thị trong Homebrew Channel. Khi có bản cập nhật mới, TV sẽ tự báo chấm đỏ, bạn chỉ cần bấm **Update** bằng remote là xong!
