@@ -1,0 +1,30 @@
+name: Auto Extend LG webOS Developer Mode
+
+on:
+  schedule:
+    # Runs at 02:00 UTC (09:00 VN time) every 3 days
+    - cron: '0 2 */3 * *'
+  workflow_dispatch:
+
+jobs:
+  extend-session:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Extend LG Developer Mode Session
+        env:
+          LG_DEVMODE_TOKEN: ${{ secrets.LG_DEVMODE_TOKEN }}
+        run: |
+          if [ -z "$LG_DEVMODE_TOKEN" ]; then
+            echo "Error: LG_DEVMODE_TOKEN secret is not set!"
+            exit 1
+          fi
+
+          RESPONSE=$(curl -sS "https://developer.lge.com/secure/ResetDevModeSession.dev?sessionToken=${LG_DEVMODE_TOKEN}")
+          echo "LG API Response: $RESPONSE"
+
+          if echo "$RESPONSE" | grep -q '"result":"success"'; then
+            echo "✅ Successfully extended LG Developer Mode session to 1000 hours!"
+          else
+            echo "❌ Failed to extend LG Developer Mode session!"
+            exit 1
+          fi
