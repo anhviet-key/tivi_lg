@@ -1,13 +1,13 @@
 {
   "id": "com.avmovie.webos",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "type": "web",
   "title": "AV Movie 4K",
   "appDescription": "Xem phim điện ảnh, truyền hình, hoạt hình 4K đỉnh cao trên LG webOS TV. Hỗ trợ giao diện Netflix phong cách TV, điều khiển remote D-Pad, tự động cập nhật và thanh toán SePay VietQR.",
   "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avmovie.png",
   "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
-  "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.4_all.ipk",
+  "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.5_all.ipk",
   "ipkHash": {
-    "sha256": "ed0bc72cf8434b704a597499a24d0eff1d0ee1260568e6a5ff6b45c72530a00a"
+    "sha256": "a6291d61cdd631b598565b650c8031bd68c2b0afef68c5d095129f9d146e2edf"
   }
 }

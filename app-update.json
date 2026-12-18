@@ -8,11 +8,11 @@
     "forceUpdate": false
   },
   "avmovie": {
-    "version": "1.2.4",
+    "version": "1.2.5",
     "releaseDate": "2026-12-18",
-    "title": "Bản cập nhật AV Movie 4K v1.2.4",
-    "changelog": "- Sửa lỗi thanh điều khiển player không tự động ẩn khi đang phát phim\n- Tối ưu bộ đếm tự ẩn (4,5 giây) và chống rung chuột Magic Remote",
-    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.4_all.ipk",
+    "title": "Bản cập nhật AV Movie 4K v1.2.5",
+    "changelog": "- Hỗ trợ đầy đủ mọi đời TV LG webOS cũ & mới (webOS 4/5/6 đến 25)\n- Khắc phục lỗi màn hình đen, mất màu nền mờ và tự ẩn thanh điều khiển player",
+    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.5_all.ipk",
     "forceUpdate": false
   },
   "avtv": {
