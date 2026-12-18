@@ -5,66 +5,66 @@
     {
       "id": "com.anhviet.avsport.tv",
       "title": "AV Sport",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "type": "web",
       "category": "media",
       "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avsport.png",
       "manifestUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/manifests/com.anhviet.avsport.tv.json",
       "manifest": {
         "id": "com.anhviet.avsport.tv",
-        "version": "1.0.9",
+        "version": "1.0.10",
         "type": "web",
         "title": "AV Sport",
         "appDescription": "Xem trực tiếp bóng đá, thể thao HD/FHD mượt mà trên LG webOS TV. Hỗ trợ điều khiển remote TV, tự động kiểm tra bản cập nhật và thanh toán SePay VietQR.",
         "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avsport.png",
         "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
-        "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.anhviet.avsport.tv_1.0.9_all.ipk",
+        "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.anhviet.avsport.tv_1.0.10_all.ipk",
         "ipkHash": {
-          "sha256": "7d92c72c332b2a1df8bbab52791e56ec8daadc11dc8a9aebee0b24697e1cd571"
+          "sha256": "a97f3c1c7dbf88034a1d0586510fc9e706ccf6f34a0615d2a2f0ce5b9a2c70ab"
         }
       }
     },
     {
       "id": "com.avmovie.webos",
       "title": "AV Movie 4K",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "type": "web",
       "category": "media",
       "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avmovie.png",
       "manifestUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/manifests/com.avmovie.webos.json",
       "manifest": {
         "id": "com.avmovie.webos",
-        "version": "1.2.5",
+        "version": "1.2.6",
         "type": "web",
         "title": "AV Movie 4K",
         "appDescription": "Xem phim điện ảnh, truyền hình, hoạt hình 4K đỉnh cao trên LG webOS TV. Hỗ trợ giao diện Netflix phong cách TV, điều khiển remote D-Pad, tự động cập nhật và thanh toán SePay VietQR.",
         "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avmovie.png",
         "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
-        "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.5_all.ipk",
+        "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.6_all.ipk",
         "ipkHash": {
-          "sha256": "a6291d61cdd631b598565b650c8031bd68c2b0afef68c5d095129f9d146e2edf"
+          "sha256": "b715cd052fc98f32a58b7b334e970cace2a4e65900c8c3af7d3da5ee8f014085"
         }
       }
     },
     {
       "id": "com.avdev.avtv",
       "title": "AV TV (Miễn Phí)",
-      "version": "1.7.1",
+      "version": "1.7.2",
       "type": "web",
       "category": "media",
       "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avtv.png",
       "manifestUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/manifests/com.avdev.avtv.json",
       "manifest": {
         "id": "com.avdev.avtv",
-        "version": "1.7.1",
+        "version": "1.7.2",
         "type": "web",
         "title": "AV TV (Miễn Phí)",
         "appDescription": "Xem truyền hình trực tuyến miễn phí (VTV, HTV, THVL, quốc tế) chất lượng cao HD/FHD trên Smart TV LG webOS. Điều khiển remote D-Pad mượt mà.",
         "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avtv.png",
         "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
-        "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avdev.avtv_1.7.1_all.ipk",
+        "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avdev.avtv_1.7.2_all.ipk",
         "ipkHash": {
-          "sha256": "29cd72f13ca86ce28fe2058841db70783911b8f5e124b6f3d5d983d53a410eae"
+          "sha256": "984decf2854b5a6dc9ced76fe217251e15ace62e7a3f6fc4c06d2366dee7ea48"
         }
       }
     }

@@ -1,26 +1,26 @@
 {
   "avsport": {
-    "version": "1.0.9",
+    "version": "1.0.10",
     "releaseDate": "2026-12-18",
-    "title": "Bản cập nhật AV Sport v1.0.9",
-    "changelog": "- Sửa lỗi thanh nút thao tác player không tự động ẩn khi xem trên TV\n- Tự động ẩn HUD sau 4 giây không thao tác, mượt hơn với Magic Remote",
-    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.anhviet.avsport.tv_1.0.9_all.ipk",
+    "title": "Bản cập nhật AV Sport v1.0.10",
+    "changelog": "- Hỗ trợ tương thích sâu xuống tận LG webOS 3.5 (Chromium 38) đến webOS 25\n- Tự động ẩn HUD player sau 4 giây không thao tác",
+    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.anhviet.avsport.tv_1.0.10_all.ipk",
     "forceUpdate": false
   },
   "avmovie": {
-    "version": "1.2.5",
+    "version": "1.2.6",
     "releaseDate": "2026-12-18",
-    "title": "Bản cập nhật AV Movie 4K v1.2.5",
-    "changelog": "- Hỗ trợ đầy đủ mọi đời TV LG webOS cũ & mới (webOS 4/5/6 đến 25)\n- Khắc phục lỗi màn hình đen, mất màu nền mờ và tự ẩn thanh điều khiển player",
-    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.5_all.ipk",
+    "title": "Bản cập nhật AV Movie 4K v1.2.6",
+    "changelog": "- Hỗ trợ đầy đủ từ LG webOS 3.5 (Chromium 38) đến webOS 25\n- Khắc phục triệt để màn hình đen, màu sắc CSS và tự ẩn thanh điều khiển player",
+    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.6_all.ipk",
     "forceUpdate": false
   },
   "avtv": {
-    "version": "1.7.1",
+    "version": "1.7.2",
     "releaseDate": "2026-12-18",
-    "title": "Bản cập nhật AV TV v1.7.1",
-    "changelog": "- Sửa lỗi video bị thu nhỏ góc trái trên các TV LG webOS đời cũ (webOS 3/4/5/6)\n- Tối ưu hiển thị popup Cài đặt & Hướng dẫn toàn màn hình",
-    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avdev.avtv_1.7.1_all.ipk",
+    "title": "Bản cập nhật AV TV v1.7.2",
+    "changelog": "- Hỗ trợ tương thích sâu xuống tận LG webOS 3.5 (Chromium 38) đến webOS 25\n- Sửa triệt để lỗi video bị thu nhỏ góc trái trên webOS đời cũ",
+    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avdev.avtv_1.7.2_all.ipk",
     "forceUpdate": false
   }
 }
