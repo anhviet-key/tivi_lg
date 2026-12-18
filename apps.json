@@ -5,44 +5,44 @@
     {
       "id": "com.anhviet.avsport.tv",
       "title": "AV Sport",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "type": "web",
       "category": "media",
       "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avsport.png",
       "manifestUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/manifests/com.anhviet.avsport.tv.json",
       "manifest": {
         "id": "com.anhviet.avsport.tv",
-        "version": "1.0.8",
+        "version": "1.0.9",
         "type": "web",
         "title": "AV Sport",
         "appDescription": "Xem trực tiếp bóng đá, thể thao HD/FHD mượt mà trên LG webOS TV. Hỗ trợ điều khiển remote TV, tự động kiểm tra bản cập nhật và thanh toán SePay VietQR.",
         "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avsport.png",
         "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
-        "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.anhviet.avsport.tv_1.0.8_all.ipk",
+        "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.anhviet.avsport.tv_1.0.9_all.ipk",
         "ipkHash": {
-          "sha256": "6ec40467343be31239329a17ccc4d4156f54cca2f8fad5b2df16100841a4d92c"
+          "sha256": "7d92c72c332b2a1df8bbab52791e56ec8daadc11dc8a9aebee0b24697e1cd571"
         }
       }
     },
     {
       "id": "com.avmovie.webos",
       "title": "AV Movie 4K",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "type": "web",
       "category": "media",
       "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avmovie.png",
       "manifestUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/manifests/com.avmovie.webos.json",
       "manifest": {
         "id": "com.avmovie.webos",
-        "version": "1.2.3",
+        "version": "1.2.4",
         "type": "web",
         "title": "AV Movie 4K",
         "appDescription": "Xem phim điện ảnh, truyền hình, hoạt hình 4K đỉnh cao trên LG webOS TV. Hỗ trợ giao diện Netflix phong cách TV, điều khiển remote D-Pad, tự động cập nhật và thanh toán SePay VietQR.",
         "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avmovie.png",
         "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
-        "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.3_all.ipk",
+        "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.4_all.ipk",
         "ipkHash": {
-          "sha256": "a11a93b1d9987dd2aa2ae5b523d219a64bedd39ffd5edc8435b58f986731fe36"
+          "sha256": "ed0bc72cf8434b704a597499a24d0eff1d0ee1260568e6a5ff6b45c72530a00a"
         }
       }
     },

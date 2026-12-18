@@ -6,8 +6,8 @@ Kho ứng dụng chính thức cho Smart TV LG webOS, tích hợp tự động c
 
 | Tên Ứng Dụng | Phiên Bản | Thể Loại | Tải Về Trực Tiếp |
 | :--- | :--- | :--- | :--- |
-| **AV Sport** | 1.0.8 | Trực tiếp Thể thao / Bóng đá | [Tải IPK](releases/com.anhviet.avsport.tv_1.0.8_all.ipk) |
-| **AV Movie 4K** | 1.2.3 | Phim ảnh / Hoạt hình / 4K | [Tải IPK](releases/com.avmovie.webos_1.2.3_all.ipk) |
+| **AV Sport** | 1.0.9 | Trực tiếp Thể thao / Bóng đá | [Tải IPK](releases/com.anhviet.avsport.tv_1.0.9_all.ipk) |
+| **AV Movie 4K** | 1.2.4 | Phim ảnh / Hoạt hình / 4K | [Tải IPK](releases/com.avmovie.webos_1.2.4_all.ipk) |
 | **AV TV** | 1.7.1 | Truyền hình trực tuyến (Miễn phí) | [Tải IPK](releases/com.avdev.avtv_1.7.1_all.ipk) |
 
 ---
