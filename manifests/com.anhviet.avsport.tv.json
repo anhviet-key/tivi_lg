@@ -1,13 +1,13 @@
 {
   "id": "com.anhviet.avsport.tv",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "type": "web",
   "title": "AV Sport",
   "appDescription": "Xem trực tiếp bóng đá, thể thao HD/FHD mượt mà trên LG webOS TV. Hỗ trợ điều khiển remote TV, tự động kiểm tra bản cập nhật và thanh toán SePay VietQR.",
   "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/avsport.png",
   "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
-  "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.anhviet.avsport.tv_1.0.10_all.ipk",
+  "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.anhviet.avsport.tv_1.0.11_all.ipk",
   "ipkHash": {
-    "sha256": "a97f3c1c7dbf88034a1d0586510fc9e706ccf6f34a0615d2a2f0ce5b9a2c70ab"
+    "sha256": "5415b2ec14e542482c2ac1fbd9c78a96cd7f697164961730c2088c35989cd44a"
   }
 }

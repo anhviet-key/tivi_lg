@@ -1,18 +1,18 @@
 {
   "avsport": {
-    "version": "1.0.10",
-    "releaseDate": "2026-12-18",
-    "title": "Bản cập nhật AV Sport v1.0.10",
-    "changelog": "- Hỗ trợ tương thích sâu xuống tận LG webOS 3.5 (Chromium 38) đến webOS 25\n- Tự động ẩn HUD player sau 4 giây không thao tác",
-    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.anhviet.avsport.tv_1.0.10_all.ipk",
+    "version": "1.0.11",
+    "releaseDate": "2026-12-19",
+    "title": "Bản cập nhật AV Sport v1.0.11",
+    "changelog": "- Sửa triệt để điều khiển Remote (D-Pad + nút Back) trên thông báo cập nhật\n- Hướng dẫn cập nhật 1 chạm qua Homebrew Channel & tùy chọn Bỏ qua bản này",
+    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.anhviet.avsport.tv_1.0.11_all.ipk",
     "forceUpdate": false
   },
   "avmovie": {
-    "version": "1.2.6",
-    "releaseDate": "2026-12-18",
-    "title": "Bản cập nhật AV Movie 4K v1.2.6",
-    "changelog": "- Hỗ trợ đầy đủ từ LG webOS 3.5 (Chromium 38) đến webOS 25\n- Khắc phục triệt để màn hình đen, màu sắc CSS và tự ẩn thanh điều khiển player",
-    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.6_all.ipk",
+    "version": "1.2.7",
+    "releaseDate": "2026-12-19",
+    "title": "Bản cập nhật AV Movie 4K v1.2.7",
+    "changelog": "- Sửa triệt để điều khiển Remote (D-Pad + nút Back) trên thông báo cập nhật\n- Hướng dẫn cập nhật 1 chạm qua Homebrew Channel & tùy chọn Bỏ qua bản này",
+    "downloadUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avmovie.webos_1.2.7_all.ipk",
     "forceUpdate": false
   },
   "avtv": {
