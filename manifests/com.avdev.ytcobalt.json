@@ -2,7 +2,7 @@
   "id": "com.avdev.ytcobalt",
   "version": "3.0.0",
   "type": "native",
-  "title": "YouTube Cobalt (Không Quảng Cáo)",
+  "title": "AV YTube",
   "appDescription": "Xem YouTube không quảng cáo (Cobalt) trên Smart TV LG webOS. Hỗ trợ điều khiển remote TV mượt mà, trải nghiệm như app YouTube gốc.",
   "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/ytcobalt.png",
   "sourceUrl": "https://github.com/anhviet-key/tivi_lg",

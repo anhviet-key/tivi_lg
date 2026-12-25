@@ -9,7 +9,7 @@ Kho ứng dụng chính thức cho Smart TV LG webOS, tích hợp tự động c
 | **AV Sport** | 1.0.11 | Trực tiếp Thể thao / Bóng đá | [Tải IPK](releases/com.anhviet.avsport.tv_1.0.11_all.ipk) |
 | **AV Movie 4K** | 1.2.7 | Phim ảnh / Hoạt hình / 4K | [Tải IPK](releases/com.avmovie.webos_1.2.7_all.ipk) |
 | **AV TV** | 1.7.2 | Truyền hình trực tuyến (Miễn phí) | [Tải IPK](releases/com.avdev.avtv_1.7.2_all.ipk) |
-| **YouTube Cobalt** | 3.0.0 | Xem YouTube không quảng cáo | [Tải IPK](releases/com.avdev.ytcobalt_3.0.0_arm.ipk) |
+| **AV YTube** | 3.0.0 | Xem YouTube không quảng cáo | [Tải IPK](releases/com.avdev.ytcobalt_3.0.0_arm.ipk) |
 
 ---
 
