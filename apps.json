@@ -1,6 +1,6 @@
 {
   "name": "AV App Store LG TV",
-  "description": "Kho ứng dụng giải trí đỉnh cao cho Smart TV LG (AV Sport, AV Movie 4K & AV TV)",
+  "description": "Kho ứng dụng giải trí đỉnh cao cho Smart TV LG (AV Sport, AV Movie 4K, AV TV & YouTube Cobalt)",
   "packages": [
     {
       "id": "com.anhviet.avsport.tv",
@@ -65,6 +65,28 @@
         "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avdev.avtv_1.7.2_all.ipk",
         "ipkHash": {
           "sha256": "984decf2854b5a6dc9ced76fe217251e15ace62e7a3f6fc4c06d2366dee7ea48"
+        }
+      }
+    },
+    {
+      "id": "com.avdev.ytcobalt",
+      "title": "YouTube Cobalt (Không Quảng Cáo)",
+      "version": "3.0.0",
+      "type": "native",
+      "category": "media",
+      "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/ytcobalt.png",
+      "manifestUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/manifests/com.avdev.ytcobalt.json",
+      "manifest": {
+        "id": "com.avdev.ytcobalt",
+        "version": "3.0.0",
+        "type": "native",
+        "title": "YouTube Cobalt (Không Quảng Cáo)",
+        "appDescription": "Xem YouTube không quảng cáo (Cobalt) trên Smart TV LG webOS. Hỗ trợ điều khiển remote TV mượt mà, trải nghiệm như app YouTube gốc.",
+        "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/ytcobalt.png",
+        "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
+        "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avdev.ytcobalt_3.0.0_arm.ipk",
+        "ipkHash": {
+          "sha256": "308cb797721c71181fbb116a47f2e034de93e751b97b053653692f938554cff7"
         }
       }
     }

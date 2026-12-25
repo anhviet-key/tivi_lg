@@ -1,0 +1,13 @@
+{
+  "id": "com.avdev.ytcobalt",
+  "version": "3.0.0",
+  "type": "native",
+  "title": "YouTube Cobalt (Không Quảng Cáo)",
+  "appDescription": "Xem YouTube không quảng cáo (Cobalt) trên Smart TV LG webOS. Hỗ trợ điều khiển remote TV mượt mà, trải nghiệm như app YouTube gốc.",
+  "iconUri": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/icons/ytcobalt.png",
+  "sourceUrl": "https://github.com/anhviet-key/tivi_lg",
+  "ipkUrl": "https://raw.githubusercontent.com/anhviet-key/tivi_lg/main/releases/com.avdev.ytcobalt_3.0.0_arm.ipk",
+  "ipkHash": {
+    "sha256": "308cb797721c71181fbb116a47f2e034de93e751b97b053653692f938554cff7"
+  }
+}
